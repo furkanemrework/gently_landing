@@ -1,0 +1,28 @@
+.band { display: grid; grid-template-columns: minmax(200px, .7fr) minmax(0, 2fr); align-items: center; gap: 48px; padding: 28px 6%; background: #f8f8f8; border-bottom: 1px solid #e4e4e7; }
+.heading { display: flex; align-items: center; gap: 12px; }
+.heading p { max-width: 230px; margin: 0; font: 400 13px/1.5 Arial, Helvetica, sans-serif; color: #666872; }
+.pause { display: grid; place-items: center; flex: 0 0 44px; height: 44px; padding: 0; color: #62656c; background: transparent; border: 0; border-radius: 6px; cursor: pointer; }
+.pause:hover { background: #e9e9ee; color: #18191c; }
+.band button:focus-visible { outline: 2px solid #3323ed; outline-offset: 3px; }
+.marquee { overflow: hidden; min-width: 0; mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent); }
+.track { display: flex; width: max-content; animation: travel 65s linear infinite; }
+.track ul { display: flex; align-items: center; gap: 48px; margin: 0; padding: 0 48px 0 0; list-style: none; }
+.track li { display: grid; place-items: center; width: 116px; height: 70px; flex-shrink: 0; }
+.band img { display: block; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: .88; }
+.band[data-paused=true] .track { animation-play-state: paused; }
+@media (hover: hover) { .marquee:hover .track { animation-play-state: paused; } }
+@keyframes travel { to { transform: translateX(-50%); } }
+@media (max-width: 760px) {
+  .band { display: block; padding: 22px 20px 14px; }
+  .heading { justify-content: space-between; margin-bottom: 10px; }
+  .heading p { max-width: 240px; }
+  .track { animation-duration: 70s; }
+  .track ul { gap: 28px; padding-right: 28px; }
+  .track li { width: 96px; height: 64px; }
+  .track img { width: 96px; height: 30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; }
+  .marquee { overflow-x: auto; mask-image: none; }
+  .track ul[aria-hidden=true] { display: none; }
+}

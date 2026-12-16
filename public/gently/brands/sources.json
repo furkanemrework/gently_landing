@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Notion",
+    "slug": "notion",
+    "url": "https://svgl.app/library/notion.svg"
+  },
+  {
+    "name": "Webflow",
+    "slug": "webflow",
+    "url": "https://svgl.app/library/webflow-wordmark-light.svg"
+  },
+  {
+    "name": "bolt",
+    "slug": "bolt",
+    "url": "https://svgl.app/library/bolt-new.svg"
+  },
+  {
+    "name": "Lovable",
+    "slug": "lovable",
+    "url": "https://svgl.app/library/lovable.svg"
+  },
+  {
+    "name": "Linear",
+    "slug": "linear",
+    "url": "https://svgl.app/library/linear.svg"
+  },
+  {
+    "name": "Vercel",
+    "slug": "vercel",
+    "url": "https://svgl.app/library/vercel_wordmark.svg"
+  },
+  {
+    "name": "Figma",
+    "slug": "figma",
+    "url": "https://svgl.app/library/figma.svg"
+  },
+  {
+    "name": "Framer",
+    "slug": "framer",
+    "url": "https://svgl.app/library/framer.svg"
+  },
+  {
+    "name": "Supabase",
+    "slug": "supabase",
+    "url": "https://svgl.app/library/supabase_wordmark_light.svg"
+  },
+  {
+    "name": "Cursor",
+    "slug": "cursor",
+    "url": "https://svgl.app/library/cursor_wordmark_light.svg"
+  },
+  {
+    "name": "Raycast",
+    "slug": "raycast",
+    "url": "https://svgl.app/library/raycast-wordmark-light.svg"
+  },
+  {
+    "name": "Resend",
+    "slug": "resend",
+    "url": "https://svgl.app/library/resend-wordmark-black.svg"
+  },
+  {
+    "name": "Replit",
+    "slug": "replit",
+    "url": "https://svgl.app/library/replit-wordmark-light.svg"
+  },
+  {
+    "name": "Loom",
+    "slug": "loom",
+    "url": "https://svgl.app/library/loom.svg"
+  },
+  {
+    "name": "Slack",
+    "slug": "slack",
+    "url": "https://svgl.app/library/slack-wordmark.svg"
+  },
+  {
+    "name": "GitHub",
+    "slug": "github",
+    "url": "https://svgl.app/library/github_wordmark_light.svg"
+  },
+  {
+    "name": "Vanta",
+    "slug": "vanta",
+    "url": "https://cdn.prod.website-files.com/64009032676f24f376f002fc/6400ac82429afb0f7b31fa6c_vanta-logo.svg"
+  },
+  {
+    "name": "Ramp",
+    "slug": "ramp",
+    "url": "https://next.ramp.com/assets/images/ramp-logo.svg"
+  }
+]

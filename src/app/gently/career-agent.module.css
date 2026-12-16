@@ -1,0 +1,366 @@
+.page {
+  --career-blue: #074bb7;
+  min-height: 100svh;
+  overflow: clip;
+  background: var(--career-blue);
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page,
+.page * {
+  box-sizing: border-box;
+}
+
+.page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navigation {
+  position: absolute;
+  z-index: 10;
+  top: 28px;
+  left: 50%;
+  display: grid;
+  width: min(1124px, calc(100% - 48px));
+  height: 72px;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0 24px 0 28px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(18, 22, 32, .05);
+  border-radius: 28px;
+  background: rgba(246, 242, 255, .96);
+  box-shadow: 0 14px 35px rgba(18, 29, 52, .15), 0 2px 5px rgba(18, 29, 52, .08);
+  color: #111521;
+}
+
+.brand {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.brandLogo {
+  display: block;
+  width: 114px;
+  height: auto;
+  object-fit: contain;
+}
+
+.brandMark {
+  position: relative;
+  display: block;
+  width: 19px;
+  height: 15px;
+}
+
+.brandMark i {
+  position: absolute;
+  top: 1px;
+  width: 9px;
+  height: 14px;
+  background: #315fff;
+  clip-path: polygon(0 0, 100% 20%, 67% 100%, 16% 78%);
+}
+
+.brandMark i:first-child {
+  left: 0;
+}
+
+.brandMark i:last-child {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  color: #545a69;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.links a,
+.accountActions a {
+  transition: opacity 160ms ease;
+}
+
+.links a:hover,
+.accountActions a:hover {
+  opacity: .72;
+}
+
+.accountActions {
+  display: flex;
+  justify-self: end;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.accountActions a {
+  display: inline-flex;
+  min-width: 76px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+}
+
+.accountActions a:last-child {
+  min-width: 110px;
+  border-radius: 14px;
+  background: #315fff;
+  color: #fff;
+}
+
+.hero {
+  position: relative;
+  min-height: 828px;
+  height: 100svh;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #074bb7;
+}
+
+
+.copy {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(340px, 42vh, 440px) 24px 0;
+  text-align: center;
+}
+
+.copy h1 {
+  max-width: 940px;
+  margin: 0;
+  color: #fffdf8;
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: .96;
+}
+
+.copy p {
+  max-width: 760px;
+}
+
+.copy p {
+  margin: 30px 0 0;
+  color: rgba(255, 253, 248, .88);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  margin-top: 28px;
+  gap: 10px;
+}
+
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 22px;
+  border-radius: 13px;
+  background: #ff6018;
+  color: #080808;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+
+.actions a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .actions a { transition: transform 160ms ease, background-color 160ms ease; }
+  .actions svg { transition: transform 220ms ease; }
+  .actions a:is(:hover, :focus-visible) { background: #ff793c; }
+  .actions a:is(:hover, :focus-visible) svg { transform: translateX(4px); }
+  .actions a:active { transform: scale(.97); }
+}
+
+.trust {
+  margin-top: 26px;
+  color: rgba(255, 253, 248, .7);
+  font-size: 12px;
+}
+
+.logoBand {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: minmax(220px, .8fr) minmax(0, 2fr);
+  align-items: center;
+  gap: 54px;
+  min-height: 150px;
+  padding: 34px 6%;
+  border-bottom: 1px solid #e4e4e7;
+  background: #f8f8f8;
+  color: #111113;
+}
+
+.logoBand p {
+  max-width: 250px;
+  margin: 0;
+  color: #666872;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.logoBand ul {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.logoBand li {
+  color: #24252a;
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.logoBand li[data-company='vanta'] { font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.logoBand li[data-company='bolt'] { font-style: italic; font-weight: 800; }
+.logoBand li[data-company='webflow'] { font-weight: 800; letter-spacing: -.02em; }
+.logoBand li[data-company='ramp'] { font-weight: 800; text-transform: uppercase; }
+
+.trust span {
+  margin: 0 8px;
+  opacity: .55;
+}
+
+
+.ribbon {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ribbon::before,
+.ribbon::after {
+  position: absolute;
+  content: '';
+  background: linear-gradient(90deg, #9c5bd3, #4d8ce9);
+  box-shadow: 0 0 8px rgba(85, 106, 223, .16);
+}
+
+.ribbon::before {
+  top: 35.2%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+}
+
+.ribbon::after {
+  top: 0;
+  bottom: 0;
+  left: 17.2%;
+  width: 4px;
+  background: linear-gradient(180deg, #9c5bd3, #4d8ce9);
+}
+
+.bow {
+  position: absolute;
+  top: calc(35.2% + 2px);
+  left: calc(17.2% + 2px);
+  width: 280px;
+  height: 190px;
+  transform: translate(-50%, -44.737%);
+}
+
+@media (min-width: 1500px) {
+  .navigation {
+    width: min(1180px, calc(100% - 64px));
+  }
+
+}
+
+@media (max-width: 760px) {
+  .brandLogo { width: 82px; }
+  .navigation {
+    top: 12px;
+    width: calc(100% - 28px);
+    height: 56px;
+    grid-template-columns: 1fr auto;
+    padding: 0 8px 0 16px;
+    border-radius: 18px;
+  }
+
+  .links {
+    display: none;
+  }
+
+  .accountActions a:first-child {
+    display: none;
+  }
+  .accountActions a:last-child { min-width: 98px; height: 44px; padding: 0 12px; border-radius: 12px; font-size: 13px; }
+
+  .hero {
+    min-height: 700px;
+    height: auto;
+  }
+
+  .logoBand {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    min-height: 0;
+    padding: 38px 22px 42px;
+  }
+
+  .logoBand p { max-width: 290px; }
+  .logoBand ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 18px; }
+  .logoBand li { font-size: 21px; text-align: left; }
+
+  .copy {
+    padding: 234px calc(7% + 12px) 64px;
+  }
+
+  .copy h1 {
+    font-size: 43px;
+    letter-spacing: 0;
+    line-height: 1.04;
+  }
+
+  .copy p {
+    max-width: 390px;
+    margin-top: 24px;
+    font-size: 15px;
+  }
+
+  .desktopBreak {
+    display: none;
+  }
+
+  .actions a { min-height: 48px; padding: 0 18px; font-size: 16px; }
+
+
+  .ribbon { bottom: 0; height: auto; overflow: visible; }
+  .ribbon::before { top: 150px; height: 4px; }
+  .ribbon::after { left: 7%; width: 4px; }
+  .bow { top: 152px; left: calc(7% + 2px); width: 140px; height: 95px; }
+}
+
+@media (max-width: 420px) {
+  .copy h1 { font-size: 34px; }
+}

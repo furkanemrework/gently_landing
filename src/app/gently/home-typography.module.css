@@ -1,0 +1,33 @@
+.root {
+  --home-title: 46px;
+  --home-subtitle: 25px;
+  --home-body: 20px;
+  --home-label: 13px;
+  --home-feature-title: 29px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Scope editorial typography to the homepage, leaving illustrated UI untouched. */
+.root :is(section > h2, :global(#story-workflow) h2, :global(#gift-stories-title), :global(#gently-cta-title)) {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--home-title);
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: 0;
+}
+
+.root :global(#gently-cta) > div > p {
+  font-size: var(--home-body);
+  font-weight: 400;
+  line-height: 1.5;
+}
+.root :global(#gently-cta) > div > span {
+  font: 400 var(--home-label)/1.5 monospace;
+  letter-spacing: 0;
+}
+@media (max-width: 1100px) {
+  .root { --home-title: 36px; --home-subtitle: 24px; --home-body: 18px; --home-feature-title: 28px; }
+}
+@media (max-width: 760px) {
+  .root { --home-title: 32px; --home-subtitle: 22px; --home-body: 17px; --home-feature-title: 25px; }
+}

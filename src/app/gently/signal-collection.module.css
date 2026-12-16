@@ -1,0 +1,3 @@
+.collection { width: 100%; max-width: 530px; aspect-ratio: 1000 / 870; background: transparent; overflow: hidden; }
+.collection > svg { display: block; width: 100%; height: 100%; }
+@media(max-width:760px) { .collection { max-width: 360px; } }
