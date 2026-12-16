@@ -46,3 +46,7 @@ Next.js yönetimli bir ortamda kurulum ve derleme komutları sırasıyla npm ci 
 - Demo formu onaydan sonra mevcut https://calendly.com/furkantpack/30min takvimini açar. Canlıya geçmeden önce takvim hesabını, hello@gently.ai iletişim adresini ve ekip gelen kutusunu doğrulayın.
 - Ana sayfadaki müşteri kartlarını, logo kullanım izinlerini ve kampanya koşullarını içerik sahibiyle doğrulayın.
 - Testler derleme çıktısını kullanır. Kaynak değişikliklerinden sonra npm run build ve npm test komutlarını yeniden çalıştırın.
+
+## SEO
+
+Derlemeden önce `NEXT_PUBLIC_SITE_URL` değerini sitenin tam kök adresine ayarlayın (varsayılan `https://gently.work`). Alan adı değiştiğinde statik metadata, robots.txt ve sitemap.xml için yeniden derleyin.

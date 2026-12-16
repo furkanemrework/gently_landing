@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/app/seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import { RiArrowLeftLine } from '@remixicon/react';
@@ -8,10 +8,7 @@ import s from '../demo/demo.module.css';
 import letter from '../demo-letter/letter.module.css';
 import TrendsForm from './trends-form';
 
-export const metadata: Metadata = {
-  title: 'Explore your next markets | Gently',
-  description: 'Find a starting point for your next outreach campaign based on your industry, ideal customer and sending window.',
-};
+export const metadata = pageMetadata('/gently/trends');
 
 export default function TrendsPage() {
   return <><main className={s.page}>

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/app/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from './gently/career-agent.module.css';
@@ -11,10 +11,7 @@ import FamilyButtonDemo from './gently/send-planner';
 import typography from './gently/home-typography.module.css';
 import EcosystemLogos from './gently/ecosystem-logos';
 
-export const metadata: Metadata = {
-  title: 'Gently | The human touch layer for B2B outbound',
-  description: 'Turn cold signals into warm conversations with timely, personal letters and thoughtful physical touches.',
-};
+export const metadata = pageMetadata('/');
 
 const navigation = [
   ['Workflow', '#story-workflow'],

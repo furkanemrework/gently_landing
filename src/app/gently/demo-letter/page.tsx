@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/app/seo';
 import Link from 'next/link';
 import Image from 'next/image';
 import letter from './letter.module.css';
@@ -9,7 +9,7 @@ import BlueTexture from '../blue-texture';
 import ForwardFooter from '../forward-footer';
 import s from '../demo/demo.module.css';
 
-export const metadata: Metadata = { title: 'Book a demo | Gently', description: 'See how Gently turns public signals into thoughtful physical touches and warm conversations.' };
+export const metadata = pageMetadata('/gently/demo-letter');
 
 export default function GentlyLetterDemoPage() {
   return <><main className={s.page}>
