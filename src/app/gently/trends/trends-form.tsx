@@ -96,7 +96,7 @@ export default function TrendsForm() {
       </li>)}</ol>
       <div className={s.timing}><h3>Your sending window</h3><p>{timingNotes[period] ?? 'For your custom window, confirm local holidays, address availability and fulfillment lead times before scheduling. This window has not been automatically assessed.'}</p></div>
       <p className={s.disclaimer}>An editorial shortlist based on industry and ICP, with timing guidance for your chosen window. Validate demand, recipient consent, local gifting rules and delivery availability before sending.</p>
-      <Link className={s.cta} href="/gently/demo-letter">Plan my campaign <span aria-hidden="true">↗</span></Link>
+      <Link className={s.cta} href="/demo">Plan my campaign <span aria-hidden="true">↗</span></Link>
       <button className={s.edit} type="button" onClick={() => { setResult(false); requestAnimationFrame(() => formStart.current?.focus()); }}>Edit my choices</button>
     </div>}
   </div>;

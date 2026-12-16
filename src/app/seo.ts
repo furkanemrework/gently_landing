@@ -6,11 +6,11 @@ export const pages = {
     title: "Gently — Turn Cold Signals Into Warm Meetings",
     description: "Turn business signals into meaningful conversations with personalized letters, thoughtful gifts and human-first B2B outreach.",
   },
-  "/gently/trends": {
+  "/trends": {
     title: "Explore Market Trends — Gently",
     description: "Discover promising markets for your next B2B outreach campaign based on your industry and ideal customer.",
   },
-  "/gently/demo-letter": {
+  "/demo": {
     title: "Book a Demo — Gently",
     description: "Discover how Gently turns timely business signals into personalized outreach and warm conversations.",
   },

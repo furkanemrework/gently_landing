@@ -38,7 +38,7 @@ export default function CareerAgentPage() {
 
         <div className={styles.accountActions}>
           <Link href="#story-workflow">How it works</Link>
-          <Link href="/gently/trends">Explore trends</Link>
+          <Link href="/trends">Explore trends</Link>
         </div>
       </header>
 
@@ -65,7 +65,7 @@ export default function CareerAgentPage() {
             Replace generic cold outreach with physical, personalized touches, built around the moment your prospect has a reason to care.
           </p>
           <div className={styles.actions}>
-            <Link href="/gently/demo-letter">
+            <Link href="/demo">
               Plan your first touch
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <path d="M2 10h16m-6.5-6.5L18 10l-6.5 6.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />

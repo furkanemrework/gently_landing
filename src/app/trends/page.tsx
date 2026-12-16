@@ -2,13 +2,13 @@ import { pageMetadata } from '@/app/seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import { RiArrowLeftLine } from '@remixicon/react';
-import BlueTexture from '../blue-texture';
-import ForwardFooter from '../forward-footer';
-import s from '../demo/demo.module.css';
-import letter from '../demo-letter/letter.module.css';
-import TrendsForm from './trends-form';
+import BlueTexture from '@/app/gently/blue-texture';
+import ForwardFooter from '@/app/gently/forward-footer';
+import s from '@/app/gently/demo/demo.module.css';
+import letter from '@/app/gently/demo-letter/letter.module.css';
+import TrendsForm from '@/app/gently/trends/trends-form';
 
-export const metadata = pageMetadata('/gently/trends');
+export const metadata = pageMetadata('/trends');
 
 export default function TrendsPage() {
   return <><main className={s.page}>

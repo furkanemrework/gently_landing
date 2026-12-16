@@ -3,8 +3,8 @@
 Bu bağımsız Next.js uygulaması üç sayfa sunar.
 
 - `/` Gently ana sayfası
-- `/gently/trends` pazar önerileri
-- `/gently/demo-letter` demo talebi ve Calendly
+- `/trends` pazar önerileri
+- `/demo` demo talebi ve saat seçimi
 
 Formların kullandığı `POST /api/leads` sunucu üzerinde çalışır. Dağıtım için Node.js destekli bir Next.js ortamı gerekir. Yalnızca statik dosya barındıran bir ortamda formlar çalışmaz.
 
@@ -43,7 +43,7 @@ Next.js yönetimli bir ortamda kurulum ve derleme komutları sırasıyla npm ci 
 ## Yayın öncesi kontroller
 
 - Sunucu değişkenleri eksikse formlar 503 döndürür. Otomatik testler gerçek mesaj göndermeden bildirimleri denetler.
-- Demo formu onaydan sonra mevcut https://calendly.com/furkantpack/30min takvimini açar. Canlıya geçmeden önce takvim hesabını, hello@gently.ai iletişim adresini ve ekip gelen kutusunu doğrulayın.
+- Demo formu, ziyaretçinin yerel saatine göre hafta içi 09.00–17.00 arasında 30 dakikalık görüşme taleplerini LEADS_TO_EMAIL adresine iletir. Ekip saati e-postayla onaylar.
 - Ana sayfadaki müşteri kartlarını, logo kullanım izinlerini ve kampanya koşullarını içerik sahibiyle doğrulayın.
 - Testler derleme çıktısını kullanır. Kaynak değişikliklerinden sonra npm run build ve npm test komutlarını yeniden çalıştırın.
 

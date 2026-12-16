@@ -1,15 +1,15 @@
 import { pageMetadata } from '@/app/seo';
 import Link from 'next/link';
 import Image from 'next/image';
-import letter from './letter.module.css';
+import letter from '@/app/gently/demo-letter/letter.module.css';
 import { RiArrowLeftLine, RiTimeLine, RiShieldCheckLine, RiArrowRightLine } from '@remixicon/react';
-import DemoForm from '../demo/demo-form';
-import GentlyCta from '../gently-cta';
-import BlueTexture from '../blue-texture';
-import ForwardFooter from '../forward-footer';
-import s from '../demo/demo.module.css';
+import DemoForm from '@/app/gently/demo/demo-form';
+import GentlyCta from '@/app/gently/gently-cta';
+import BlueTexture from '@/app/gently/blue-texture';
+import ForwardFooter from '@/app/gently/forward-footer';
+import s from '@/app/gently/demo/demo.module.css';
 
-export const metadata = pageMetadata('/gently/demo-letter');
+export const metadata = pageMetadata('/demo');
 
 export default function GentlyLetterDemoPage() {
   return <><main className={s.page}>
